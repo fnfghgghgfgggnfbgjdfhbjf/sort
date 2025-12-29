@@ -12,4 +12,3 @@ C:\Users\anton\source\repos\sort\sort\obj\Debug\net8.0\refint\sort.dll
 C:\Users\anton\source\repos\sort\sort\obj\Debug\net8.0\sort.pdb
 C:\Users\anton\source\repos\sort\sort\obj\Debug\net8.0\sort.genruntimeconfig.cache
 C:\Users\anton\source\repos\sort\sort\obj\Debug\net8.0\ref\sort.dll
-C:\Users\anton\source\repos\sort\sort\obj\Debug\net8.0\sort.sourcelink.json

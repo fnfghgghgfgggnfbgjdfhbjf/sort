@@ -1,7 +1,7 @@
 ﻿
 
 int[] array = { 12, 2, 13, 24, 5, 0, 7, 8, 4, 1 };
-
+Console.Write("Сортировка: ");
 
 bool end = true;
 int shift = 1;
